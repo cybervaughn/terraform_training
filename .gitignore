@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+.terraform.lock.hcl
+# Credentials / secrets
+*.csv
+
+# Windows junk
+Thumbs.db
+Desktop.ini
